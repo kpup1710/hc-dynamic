@@ -1,0 +1,86 @@
+{
+  "runs": [
+    {
+      "run": "hc-s1-case1-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s1_case1_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "/home/linhtd32/mHC-manifold-constrained-hyper-connections/examples/nanogpt/analysis/96l_partial10_token_coalescence_attention_only/hc-s1-case1-96l-partial10",
+      "forward_mode": "attention_only",
+      "num_sequences": 8,
+      "min_endpoint_distance": 0.04262614622712135,
+      "largest_cluster_size": 6
+    },
+    {
+      "run": "hc-s1-case2-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s1_case2_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "/home/linhtd32/mHC-manifold-constrained-hyper-connections/examples/nanogpt/analysis/96l_partial10_token_coalescence_attention_only/hc-s1-case2-96l-partial10",
+      "forward_mode": "attention_only",
+      "num_sequences": 8,
+      "min_endpoint_distance": 0.11695754528045654,
+      "largest_cluster_size": 2
+    },
+    {
+      "run": "hc-s1-case3-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s1_case3_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "/home/linhtd32/mHC-manifold-constrained-hyper-connections/examples/nanogpt/analysis/96l_partial10_token_coalescence_attention_only/hc-s1-case3-96l-partial10",
+      "forward_mode": "attention_only",
+      "num_sequences": 8,
+      "min_endpoint_distance": 0.12156254798173904,
+      "largest_cluster_size": 4
+    },
+    {
+      "run": "hc-s1-case4-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s1_case4_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "/home/linhtd32/mHC-manifold-constrained-hyper-connections/examples/nanogpt/analysis/96l_partial10_token_coalescence_attention_only/hc-s1-case4-96l-partial10",
+      "forward_mode": "attention_only",
+      "num_sequences": 8,
+      "min_endpoint_distance": 1.0483959913253784,
+      "largest_cluster_size": 1
+    },
+    {
+      "run": "hc-s1-case5-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s1_case5_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "/home/linhtd32/mHC-manifold-constrained-hyper-connections/examples/nanogpt/analysis/96l_partial10_token_coalescence_attention_only/hc-s1-case5-96l-partial10",
+      "forward_mode": "attention_only",
+      "num_sequences": 8,
+      "min_endpoint_distance": 0.04570697247982025,
+      "largest_cluster_size": 5
+    },
+    {
+      "run": "hc-s2-case1-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s2_case1_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "/home/linhtd32/mHC-manifold-constrained-hyper-connections/examples/nanogpt/analysis/96l_partial10_token_coalescence_attention_only/hc-s2-case1-96l-partial10",
+      "forward_mode": "attention_only",
+      "num_sequences": 8,
+      "min_endpoint_distance": 8.91887378692627,
+      "largest_cluster_size": 1
+    },
+    {
+      "run": "hc-s2-case2-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s2_case2_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "/home/linhtd32/mHC-manifold-constrained-hyper-connections/examples/nanogpt/analysis/96l_partial10_token_coalescence_attention_only/hc-s2-case2-96l-partial10",
+      "forward_mode": "attention_only",
+      "num_sequences": 8,
+      "min_endpoint_distance": 2.434936761856079,
+      "largest_cluster_size": 1
+    },
+    {
+      "run": "hc-s2-case3-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s2_case3_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "/home/linhtd32/mHC-manifold-constrained-hyper-connections/examples/nanogpt/analysis/96l_partial10_token_coalescence_attention_only/hc-s2-case3-96l-partial10",
+      "forward_mode": "attention_only",
+      "num_sequences": 8,
+      "min_endpoint_distance": 0.21307708323001862,
+      "largest_cluster_size": 3
+    },
+    {
+      "run": "hc-s2-case4-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s2_case4_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "/home/linhtd32/mHC-manifold-constrained-hyper-connections/examples/nanogpt/analysis/96l_partial10_token_coalescence_attention_only/hc-s2-case4-96l-partial10",
+      "forward_mode": "attention_only",
+      "num_sequences": 8,
+      "min_endpoint_distance": 6.526778697967529,
+      "largest_cluster_size": 1
+    }
+  ],
+  "missing": []
+}

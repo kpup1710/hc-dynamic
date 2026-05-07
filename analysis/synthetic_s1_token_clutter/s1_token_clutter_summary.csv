@@ -1,0 +1,6 @@
+case,description,endpoint_median_pairwise,mean_endpoint_pairwise,max_endpoint_pairwise,num_cluster_regions,num_diverging_tokens,max_cluster_radius
+1,all tokens converge to one shared region,0.09390830439469294,0.08221623945360425,0.13892035887898407,1,0,0.07717231403856104
+2,"all tokens converge to the same region, with a more direct path",0.09390830439469294,0.08221623945360425,0.13892035887898407,1,0,0.07717231403856104
+3,"some tokens cluster around one region, while others diverge away",0.16904539424423115,0.3159498043045837,0.7225324596879976,1,8,0.0779063023517947
+4,all tokens diverge away into distinct directions,1.2153857461927031,1.006457258524725,1.6830094502271566,0,24,nan
+5,all tokens diverge maximally — pairs scatter to the full periphery,1.4713042744037708,1.324550592402641,2.0888872152959577,0,24,nan

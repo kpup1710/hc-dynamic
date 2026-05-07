@@ -1,0 +1,61 @@
+{
+  "parameters": {
+    "d": 5,
+    "L": 5,
+    "alpha1": 0.6,
+    "alpha2": 0.4,
+    "beta1": 0.8,
+    "beta2": 0.5,
+    "h12": 0.3,
+    "h21": 0.2,
+    "W": "0.1 * I_5",
+    "Q_seed": 42
+  },
+  "plots": {
+    "exp1": "analysis/two_stream_bifurcation/exp1_bifurcation.png",
+    "exp1_primary_branch": "analysis/two_stream_bifurcation/exp1_primary_branch.png",
+    "exp1_max_abs_amplitude": "analysis/two_stream_bifurcation/exp1_max_abs_amplitude.png",
+    "exp2": "analysis/two_stream_bifurcation/exp2_bifurcation.png",
+    "exp2_primary_branch": "analysis/two_stream_bifurcation/exp2_primary_branch.png",
+    "exp2_max_abs_amplitude": "analysis/two_stream_bifurcation/exp2_max_abs_amplitude.png",
+    "exp3": "analysis/two_stream_bifurcation/exp3_bifurcation.png",
+    "exp3_primary_branch": "analysis/two_stream_bifurcation/exp3_primary_branch.png",
+    "exp3_max_abs_amplitude": "analysis/two_stream_bifurcation/exp3_max_abs_amplitude.png",
+    "exp4": "analysis/two_stream_bifurcation/exp4_bifurcation.png",
+    "exp4_primary_branch": "analysis/two_stream_bifurcation/exp4_primary_branch.png",
+    "exp4_max_abs_amplitude": "analysis/two_stream_bifurcation/exp4_max_abs_amplitude.png",
+    "exp1_restricted_antiphase": "analysis/two_stream_bifurcation/exp1_restricted_antiphase.png",
+    "exp1_reduced_continuation": "analysis/two_stream_bifurcation/exp1_reduced_continuation.png",
+    "exp1_local_reduced_continuation": "analysis/two_stream_bifurcation/exp1_local_reduced_continuation.png"
+  },
+  "notes": [
+    "exp1 $\\Lambda=(-1,-2,-3,-4,-5)$: lambda_max=-1",
+    "exp1 $\\Lambda=(-0.5,-1,-2,-3,-4)$: lambda_max=-0.5",
+    "exp2 $\\Lambda=(-1,-2,-3,-4,-5)$: lambda_max=-1",
+    "exp2 $\\Lambda=(-0.5,-1,-2,-3,-4)$: lambda_max=-0.5",
+    "exp3 $\\lambda_{\\max}=3$: lambda_max=3",
+    "exp3 $\\lambda_{\\max}=5$: lambda_max=5",
+    "exp4 $\\lambda_{\\max}=3$: lambda_max=3",
+    "exp4 $\\lambda_{\\max}=2$: lambda_max=2"
+  ],
+  "time_series": [
+    {
+      "plot": "analysis/two_stream_bifurcation/exp2_just_past_tr_h_0_timeseries.png",
+      "h11": 1.4500000000000002,
+      "h22": 0.65,
+      "omega_sim": null,
+      "period": null,
+      "omega_theory": null,
+      "note": "det(H) at threshold = -0.2200",
+      "h12": 0.3,
+      "h21": 0.2
+    }
+  ],
+  "consistency_checks": {
+    "exp2_detH_at_trH_zero": -0.21999999999999997,
+    "exp3_detH_at_closest_Cd_lambda3": -0.14639999999999992,
+    "exp3_detH_at_closest_Cd_lambda5": -0.4599999999999999,
+    "exp4_Cd_at_Bd_zero_lambda3": -2.2324,
+    "exp4_Cd_at_Bd_zero_lambda2": -1.3603999999999998
+  }
+}

@@ -1,0 +1,6 @@
+run,sequence,final_state,finite_endpoint_tokens,nonfinite_endpoint_tokens,min_endpoint_distance,median_endpoint_distance,max_endpoint_distance,num_close_pairs,num_clusters,largest_cluster_size,pca_var_1,pca_var_2,combined_pca_var_1,combined_pca_var_2,combined_unit_pca_var_1,combined_unit_pca_var_2
+hc-s1-case3-96l-partial10,0,attn_pre_95,0,10,nan,nan,nan,0,10,1,nan,nan,nan,nan,0.40896568510293957,0.14999248534151874
+hc-s1-case3-96l-partial10,1,attn_pre_95,0,10,nan,nan,nan,0,10,1,nan,nan,nan,nan,0.40896568510293957,0.14999248534151874
+hc-s1-case3-96l-partial10,2,attn_pre_95,0,10,nan,nan,nan,0,10,1,nan,nan,nan,nan,0.40896568510293957,0.14999248534151874
+hc-s1-case3-96l-partial10,3,attn_pre_95,0,10,nan,nan,nan,0,10,1,nan,nan,nan,nan,0.40896568510293957,0.14999248534151874
+hc-s1-case3-96l-partial10,4,attn_pre_95,0,10,nan,nan,nan,0,10,1,nan,nan,nan,nan,0.40896568510293957,0.14999248534151874

@@ -1,0 +1,38 @@
+Two-stream bifurcation simulation summary
+
+Generated files:
+- exp1: analysis/two_stream_bifurcation/exp1_bifurcation.png
+- exp1_primary_branch: analysis/two_stream_bifurcation/exp1_primary_branch.png
+- exp1_max_abs_amplitude: analysis/two_stream_bifurcation/exp1_max_abs_amplitude.png
+- exp2: analysis/two_stream_bifurcation/exp2_bifurcation.png
+- exp2_primary_branch: analysis/two_stream_bifurcation/exp2_primary_branch.png
+- exp2_max_abs_amplitude: analysis/two_stream_bifurcation/exp2_max_abs_amplitude.png
+- exp3: analysis/two_stream_bifurcation/exp3_bifurcation.png
+- exp3_primary_branch: analysis/two_stream_bifurcation/exp3_primary_branch.png
+- exp3_max_abs_amplitude: analysis/two_stream_bifurcation/exp3_max_abs_amplitude.png
+- exp4: analysis/two_stream_bifurcation/exp4_bifurcation.png
+- exp4_primary_branch: analysis/two_stream_bifurcation/exp4_primary_branch.png
+- exp4_max_abs_amplitude: analysis/two_stream_bifurcation/exp4_max_abs_amplitude.png
+- exp1_restricted_antiphase: analysis/two_stream_bifurcation/exp1_restricted_antiphase.png
+- exp1_reduced_continuation: analysis/two_stream_bifurcation/exp1_reduced_continuation.png
+- exp1_local_reduced_continuation: analysis/two_stream_bifurcation/exp1_local_reduced_continuation.png
+- time series: analysis/two_stream_bifurcation/exp2_just_past_tr_h_0_timeseries.png
+
+Consistency checks:
+- exp2_detH_at_trH_zero: -0.22
+- exp3_detH_at_closest_Cd_lambda3: -0.1464
+- exp3_detH_at_closest_Cd_lambda5: -0.46
+- exp4_Cd_at_Bd_zero_lambda3: -2.2324
+- exp4_Cd_at_Bd_zero_lambda2: -1.3604
+
+Numerical notes:
+- Fixed points were obtained with scipy.optimize.root using cold starts only at the first parameter value, then continuation from tracked branches.
+- Exp. 1 uses deterministic anti-phase token critical seeds/projection so the negative-spectrum overlays track the same decoupled branch.
+- exp1_restricted_antiphase.png solves the exact two-amplitude anti-phase invariant subspace for the clean theorem diagnostic.
+- exp1_reduced_continuation.png traces actual roots of the 2D anti-phase reduced system from the bifurcation outward.
+- exp1_local_reduced_continuation.png restricts that reduced-root plot to a small neighborhood of det(H)=0, where the local theorem applies most directly.
+- Stability was classified with a central finite-difference Jacobian using eps=1e-6.
+- Attention axes use the corrected linearization of the implemented + beta_i V^T attention RHS.
+- With fixed h21=+0.2, Exp. 2 has det(H)<0 at tr(H)=0; the requested Hopf frequency is not real.
+- With fixed h21=+0.2 and the Exp. 3 path, corrected Cd does not cross zero for lambda_max in {3, 5}.
+- Exp. 4 is treated as a real-eigenvalue static/saddle crossing; no Exp. 4 time series is generated.

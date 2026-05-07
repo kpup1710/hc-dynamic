@@ -1,0 +1,169 @@
+{
+  "run": "hc-s1-case4-96l-partial10",
+  "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s1_case4_96l_partial10_constrained-d150/ckpt.pt",
+  "capture": "attn_pre",
+  "split": "val",
+  "batch_size": 8,
+  "block_size": 1024,
+  "seed": 1337,
+  "device": "cuda",
+  "state_device": "cpu",
+  "first_n_tokens": 10,
+  "endpoint_threshold": 1.0,
+  "samples": [
+    {
+      "path": "/home/linhtd32/mHC-manifold-constrained-hyper-connections/examples/nanogpt/data/fineweb10B/fineweb_val_000000.bin",
+      "start": 27655818
+    },
+    {
+      "path": "/home/linhtd32/mHC-manifold-constrained-hyper-connections/examples/nanogpt/data/fineweb10B/fineweb_val_000000.bin",
+      "start": 49578581
+    },
+    {
+      "path": "/home/linhtd32/mHC-manifold-constrained-hyper-connections/examples/nanogpt/data/fineweb10B/fineweb_val_000000.bin",
+      "start": 56493800
+    },
+    {
+      "path": "/home/linhtd32/mHC-manifold-constrained-hyper-connections/examples/nanogpt/data/fineweb10B/fineweb_val_000000.bin",
+      "start": 89836202
+    },
+    {
+      "path": "/home/linhtd32/mHC-manifold-constrained-hyper-connections/examples/nanogpt/data/fineweb10B/fineweb_val_000000.bin",
+      "start": 23926713
+    },
+    {
+      "path": "/home/linhtd32/mHC-manifold-constrained-hyper-connections/examples/nanogpt/data/fineweb10B/fineweb_val_000000.bin",
+      "start": 645855
+    },
+    {
+      "path": "/home/linhtd32/mHC-manifold-constrained-hyper-connections/examples/nanogpt/data/fineweb10B/fineweb_val_000000.bin",
+      "start": 52194363
+    },
+    {
+      "path": "/home/linhtd32/mHC-manifold-constrained-hyper-connections/examples/nanogpt/data/fineweb10B/fineweb_val_000000.bin",
+      "start": 22740913
+    }
+  ],
+  "sequences": [
+    {
+      "run": "hc-s1-case4-96l-partial10",
+      "sequence": 0,
+      "final_state": "attn_pre_95",
+      "finite_endpoint_tokens": 10,
+      "nonfinite_endpoint_tokens": 0,
+      "min_endpoint_distance": 7.777593612670898,
+      "median_endpoint_distance": 20.35785484313965,
+      "max_endpoint_distance": 30.540040969848633,
+      "num_close_pairs": 0,
+      "num_clusters": 10,
+      "largest_cluster_size": 1,
+      "pca_var_1": 0.7702090740203857,
+      "pca_var_2": 0.14856310188770294
+    },
+    {
+      "run": "hc-s1-case4-96l-partial10",
+      "sequence": 1,
+      "final_state": "attn_pre_95",
+      "finite_endpoint_tokens": 10,
+      "nonfinite_endpoint_tokens": 0,
+      "min_endpoint_distance": 13.87216567993164,
+      "median_endpoint_distance": 28.126049041748047,
+      "max_endpoint_distance": 53.79678726196289,
+      "num_close_pairs": 0,
+      "num_clusters": 10,
+      "largest_cluster_size": 1,
+      "pca_var_1": 0.6218152642250061,
+      "pca_var_2": 0.2701052129268646
+    },
+    {
+      "run": "hc-s1-case4-96l-partial10",
+      "sequence": 2,
+      "final_state": "attn_pre_95",
+      "finite_endpoint_tokens": 10,
+      "nonfinite_endpoint_tokens": 0,
+      "min_endpoint_distance": 14.679423332214355,
+      "median_endpoint_distance": 28.21529197692871,
+      "max_endpoint_distance": 64.88259887695312,
+      "num_close_pairs": 0,
+      "num_clusters": 10,
+      "largest_cluster_size": 1,
+      "pca_var_1": 0.8391658663749695,
+      "pca_var_2": 0.15450629591941833
+    },
+    {
+      "run": "hc-s1-case4-96l-partial10",
+      "sequence": 3,
+      "final_state": "attn_pre_95",
+      "finite_endpoint_tokens": 10,
+      "nonfinite_endpoint_tokens": 0,
+      "min_endpoint_distance": 10.497528076171875,
+      "median_endpoint_distance": 24.160093307495117,
+      "max_endpoint_distance": 34.646305084228516,
+      "num_close_pairs": 0,
+      "num_clusters": 10,
+      "largest_cluster_size": 1,
+      "pca_var_1": 0.6865445971488953,
+      "pca_var_2": 0.1991320699453354
+    },
+    {
+      "run": "hc-s1-case4-96l-partial10",
+      "sequence": 4,
+      "final_state": "attn_pre_95",
+      "finite_endpoint_tokens": 10,
+      "nonfinite_endpoint_tokens": 0,
+      "min_endpoint_distance": 15.210972785949707,
+      "median_endpoint_distance": 34.26282501220703,
+      "max_endpoint_distance": 51.93320846557617,
+      "num_close_pairs": 0,
+      "num_clusters": 10,
+      "largest_cluster_size": 1,
+      "pca_var_1": 0.6335495114326477,
+      "pca_var_2": 0.2226889729499817
+    },
+    {
+      "run": "hc-s1-case4-96l-partial10",
+      "sequence": 5,
+      "final_state": "attn_pre_95",
+      "finite_endpoint_tokens": 10,
+      "nonfinite_endpoint_tokens": 0,
+      "min_endpoint_distance": 13.016281127929688,
+      "median_endpoint_distance": 19.97433090209961,
+      "max_endpoint_distance": 34.71883010864258,
+      "num_close_pairs": 0,
+      "num_clusters": 10,
+      "largest_cluster_size": 1,
+      "pca_var_1": 0.6279911398887634,
+      "pca_var_2": 0.1657581329345703
+    },
+    {
+      "run": "hc-s1-case4-96l-partial10",
+      "sequence": 6,
+      "final_state": "attn_pre_95",
+      "finite_endpoint_tokens": 10,
+      "nonfinite_endpoint_tokens": 0,
+      "min_endpoint_distance": 8.292899131774902,
+      "median_endpoint_distance": 19.18897819519043,
+      "max_endpoint_distance": 26.596372604370117,
+      "num_close_pairs": 0,
+      "num_clusters": 10,
+      "largest_cluster_size": 1,
+      "pca_var_1": 0.785645067691803,
+      "pca_var_2": 0.2143513411283493
+    },
+    {
+      "run": "hc-s1-case4-96l-partial10",
+      "sequence": 7,
+      "final_state": "attn_pre_95",
+      "finite_endpoint_tokens": 10,
+      "nonfinite_endpoint_tokens": 0,
+      "min_endpoint_distance": 15.495877265930176,
+      "median_endpoint_distance": 21.883630752563477,
+      "max_endpoint_distance": 30.606178283691406,
+      "num_close_pairs": 0,
+      "num_clusters": 10,
+      "largest_cluster_size": 1,
+      "pca_var_1": 0.9961535334587097,
+      "pca_var_2": 0.0026766674127429724
+    }
+  ]
+}

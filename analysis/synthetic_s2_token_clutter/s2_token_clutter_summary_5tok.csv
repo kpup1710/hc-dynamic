@@ -1,0 +1,5 @@
+case,description,endpoint_median_pairwise,mean_endpoint_pairwise,max_endpoint_pairwise,num_cluster_regions,num_diverging_tokens,max_cluster_radius
+Case 1,all tokens converge to one shared region,0.10198231881592501,0.090476669280123,0.13137670148769087,1,0,0.08112516347255698
+Case 2,tokens land on a ring around the origin — critical / marginal stability,0.5244804967676144,0.465308584869204,0.6756516076509815,1,0,0.41721512643029307
+Case 3,all tokens diverge away into distinct directions,1.318751183867233,1.1631748071867911,1.5720785633571808,0,5,nan
+Case 4,all tokens diverge maximally — pairs scatter to the full periphery,0.9462990344405092,0.9524979881860292,1.744786866190415,0,5,nan

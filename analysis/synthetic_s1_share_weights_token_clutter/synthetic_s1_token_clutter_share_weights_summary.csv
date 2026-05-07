@@ -1,0 +1,6 @@
+case,description,endpoint_median_pairwise,mean_endpoint_pairwise,max_endpoint_pairwise,num_cluster_regions,num_diverging_tokens,max_cluster_radius
+1,all tokens converge to the origin (wide arcs),0.06707736028192353,0.058725885324003024,0.09922882777070292,1,0,0.055123081456115
+2,all tokens converge to the origin (more direct paths),0.06707736028192353,0.058725885324003024,0.09922882777070292,1,0,0.055123081456115
+3,transition — two diffuse blobs beginning to separate near origin,0.4176901500477421,0.4516583852492234,1.0230692016703378,2,0,0.24427606406318267
+4,tokens converge to one of two nonzero symmetric clusters,0.8963925742509534,0.5909473999972557,1.199855473420109,2,0,0.0888276596593392
+5,tokens converge to two larger-amplitude symmetric clusters,1.1931333902918768,0.7299392615715256,1.458332416197396,2,0,0.0777242022019218

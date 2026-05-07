@@ -1,0 +1,77 @@
+{
+  "runs": [
+    {
+      "run": "hc-s1-case1-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s1_case1_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "examples/nanogpt/analysis/96l_partial10_token_coalescence/hc-s1-case1-96l-partial10",
+      "num_sequences": 8,
+      "min_endpoint_distance": 7.704009532928467,
+      "largest_cluster_size": 1
+    },
+    {
+      "run": "hc-s1-case2-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s1_case2_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "examples/nanogpt/analysis/96l_partial10_token_coalescence/hc-s1-case2-96l-partial10",
+      "num_sequences": 8,
+      "min_endpoint_distance": 6.818192958831787,
+      "largest_cluster_size": 1
+    },
+    {
+      "run": "hc-s1-case3-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s1_case3_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "examples/nanogpt/analysis/96l_partial10_token_coalescence/hc-s1-case3-96l-partial10",
+      "num_sequences": 8,
+      "min_endpoint_distance": 7.3812150955200195,
+      "largest_cluster_size": 1
+    },
+    {
+      "run": "hc-s1-case4-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s1_case4_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "examples/nanogpt/analysis/96l_partial10_token_coalescence/hc-s1-case4-96l-partial10",
+      "num_sequences": 8,
+      "min_endpoint_distance": 7.777593612670898,
+      "largest_cluster_size": 1
+    },
+    {
+      "run": "hc-s1-case5-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s1_case5_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "examples/nanogpt/analysis/96l_partial10_token_coalescence/hc-s1-case5-96l-partial10",
+      "num_sequences": 8,
+      "min_endpoint_distance": 9.37508773803711,
+      "largest_cluster_size": 1
+    },
+    {
+      "run": "hc-s2-case1-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s2_case1_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "examples/nanogpt/analysis/96l_partial10_token_coalescence/hc-s2-case1-96l-partial10",
+      "num_sequences": 8,
+      "min_endpoint_distance": 4.703885078430176,
+      "largest_cluster_size": 1
+    },
+    {
+      "run": "hc-s2-case2-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s2_case2_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "examples/nanogpt/analysis/96l_partial10_token_coalescence/hc-s2-case2-96l-partial10",
+      "num_sequences": 8,
+      "min_endpoint_distance": 7.292276859283447,
+      "largest_cluster_size": 1
+    },
+    {
+      "run": "hc-s2-case3-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s2_case3_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "examples/nanogpt/analysis/96l_partial10_token_coalescence/hc-s2-case3-96l-partial10",
+      "num_sequences": 8,
+      "min_endpoint_distance": 7.595633506774902,
+      "largest_cluster_size": 1
+    },
+    {
+      "run": "hc-s2-case4-96l-partial10",
+      "ckpt": "examples/nanogpt/out-train_fineweb10B_hc_s2_case4_96l_partial10_constrained-d150/ckpt.pt",
+      "out_dir": "examples/nanogpt/analysis/96l_partial10_token_coalescence/hc-s2-case4-96l-partial10",
+      "num_sequences": 8,
+      "min_endpoint_distance": 7.680570602416992,
+      "largest_cluster_size": 1
+    }
+  ],
+  "missing": []
+}

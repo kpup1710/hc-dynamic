@@ -1,0 +1,5 @@
+case,description,endpoint_median_pairwise,mean_endpoint_pairwise,max_endpoint_pairwise,num_cluster_regions,num_diverging_tokens,max_cluster_radius
+1,all tokens converge to the origin,0.06997380469499981,0.06366626564020975,0.09996431309461938,1,0,0.05501083248765145
+2,"critical — tokens orbit the origin, landing on a diffuse ring",0.5038113938039985,0.45839711260951016,0.7197430542812596,1,0,0.3960779939110905
+3,tokens diverge into 4 cross-sequence clusters,1.1762355022164326,1.0443832196837064,1.6227195270482517,0,8,nan
+4,maximal divergence — 4 cross-sequence pairs scatter to the periphery,1.4252351831247898,1.382205019176786,2.057742481050357,0,8,nan
